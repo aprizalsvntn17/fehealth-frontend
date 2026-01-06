@@ -2,7 +2,7 @@
  * API Service for communicating with Flask backend
  */
 
-const API_BASE_URL = import.meta.env.VITE_API_URL || '/api'
+const API_BASE_URL = (import.meta.env.VITE_API_URL || '/api').replace(/\/$/, '')
 
 /**
  * Send a message to the chatbot
